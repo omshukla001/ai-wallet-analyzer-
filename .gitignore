@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+paisa/node_modules/
+paisa/whatsapp-bot/node_modules/
+
+# Expo
+paisa/.expo/
+paisa/dist/
+paisa/web-build/
+
+# Android
+paisa/android/.gradle/
+paisa/android/build/
+paisa/android/local.properties
+paisa/android/app/build/
+paisa/android/.idea/
+
+# APK files
+*.apk
+*.aab
+
+# Environment variables
+.env
+paisa/whatsapp-bot/.env
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
+
+# Kiro
+.claude/

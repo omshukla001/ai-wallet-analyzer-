@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "Paisa",
+    "slug": "paisa",
+    "version": "1.0.0",
+    "scheme": "paisa",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#080F1A"
+    },
+    "newArchEnabled": true,
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-font"
+    ],
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#10B981"
+      },
+      "package": "com.om.paisa"
+    },
+    "ios": {
+      "bundleIdentifier": "com.om.paisa"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+export const theme = {
+  colors: {
+    bg:          '#080F1A',
+    card:        '#111827',
+    cardAlt:     '#1a2235',
+    border:      '#1f2937',
+    accent:      '#22d3a5',
+    income:      '#10B981',
+    expense:     '#EF4444',
+    warning:     '#F59E0B',
+    textPrimary: '#F9FAFB',
+    textSecond:  '#9CA3AF',
+    textMuted:   '#4B5563',
+  },
+  ruleStatus: {
+    good:  '#10B981',
+    warn:  '#F59E0B',
+    over:  '#EF4444',
+    info:  '#3B82F6',
+    under: '#F59E0B',
+  },
+  spacing: { xs: 4, sm: 8, md: 16, lg: 24, xl: 32 },
+  radius:  { sm: 8, md: 12, lg: 16, xl: 24 },
+  font:    { sm: 12, md: 14, lg: 16, xl: 20, xxl: 28, xxxl: 40 },
+};
